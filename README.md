@@ -2,9 +2,12 @@
 
 🎓Bachelor of Computer Engineering, **Dankook University(DKU)**
 
-## I learning these...
+## I use these...
 - Python
-- Django
-- C#
-- Node.js
-- postgreSQL
+- linux
+- (Will be...) Go or Rust
+
+## Candidates I want to be
+- Network Manager
+- Server Manager
+- Backend Engineer
